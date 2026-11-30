@@ -6,7 +6,7 @@
 const PHONE = '042-719-1350';
 const PHONE_HREF = 'tel:0427191350';
 const KAKAO_CHANNEL_URL = '';
-const YOUTUBE_CHANNEL_URL = '';
+const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@백세인생방문간호센터/videos';
 
 /* ── Header HTML ──────────────────────────────────────────── */
 const HEADER_HTML = `

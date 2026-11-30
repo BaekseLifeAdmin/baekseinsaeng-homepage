@@ -4722,13 +4722,12 @@ body[data-page="about"] .service-icons-wrap .svc-card-link {
     display: none !important;
   }
 
-  /* 상시 플로팅 버튼: 전화만 남기고 카카오톡·유튜브 숨김 */
-  .fixed-cta-kakao,
-  .fixed-cta-youtube {
+  /* 카카오톡 버튼만 숨기고 유튜브 채널 버튼은 유지 */
+  .fixed-cta-kakao {
     display: none !important;
   }
 
-  /* 전화 버튼만 남았으니 위치를 아래로 */
+  /* 전화·유튜브 버튼을 우측 하단에 유지 */
   .fixed-cta {
     bottom: 24px !important;
   }

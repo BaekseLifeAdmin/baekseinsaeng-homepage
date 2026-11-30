@@ -159,6 +159,24 @@
   padding: 72px 0 96px;
 }
 
+/* 사례는 아래로 갈수록 최근 순서로 표시합니다. */
+.case-list #case-08,
+.case-quick-nav a[href="#case-08"] { order: 1; }
+.case-list #case-07,
+.case-quick-nav a[href="#case-07"] { order: 2; }
+.case-list #case-06,
+.case-quick-nav a[href="#case-06"] { order: 3; }
+.case-list #case-05,
+.case-quick-nav a[href="#case-05"] { order: 4; }
+.case-list #case-04,
+.case-quick-nav a[href="#case-04"] { order: 5; }
+.case-list #case-03,
+.case-quick-nav a[href="#case-03"] { order: 6; }
+.case-list #case-02,
+.case-quick-nav a[href="#case-02"] { order: 7; }
+.case-list #case-01,
+.case-quick-nav a[href="#case-01"] { order: 8; }
+
 .case-row {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);

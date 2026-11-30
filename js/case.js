@@ -62,6 +62,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
+  // 사례 목록은 CSS order로 최신 사례가 아래에 오도록 역순 배치되어 있으므로,
+  // DOM 작성 순서가 아니라 실제 화면상 위치를 기준으로 활성 항목을 판단한다.
+  const getSectionsInVisualOrder = () => [...sections].sort(
+    (first, second) => first.getBoundingClientRect().top - second.getBoundingClientRect().top
+  );
+
   const updateNav = () => {
     const headerOffset = 110;
 
@@ -98,8 +104,9 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    let current = sections[0];
-    sections.forEach(section => {
+    const visualSections = getSectionsInVisualOrder();
+    let current = visualSections[0];
+    visualSections.forEach(section => {
       if (section.getBoundingClientRect().top <= headerOffset) current = section;
     });
     setActive(current.id);
